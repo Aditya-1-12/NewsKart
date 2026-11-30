@@ -65,38 +65,7 @@ npm run dev
 
 Now open the local URL shown in your terminal (usually `http://localhost:5173`) to explore NewsKart.
 
-## 📁 Project Structure
 
-```text
-NewsKart/
-│
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── News.jsx
-│   │   ├── NewsItem.jsx
-│   │   └── FeaturedCarousel.jsx
-│   │
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── ...
-│
-├── .env
-├── .gitignore
-├── package.json
-└── README.md
-```
-
-*Note: The folder structure above is an example. Adjust it if your actual project structure is different.*
-
-## 🔑 Environment Variables
-
-NewsKart uses a NewsAPI key to fetch news articles.
-
-For security reasons, don't upload your `.env` file or expose your API key on GitHub.
-
-Make sure `.env` is included in your `.gitignore` file.
 
 ## 💡 Why I Built This Project
 
@@ -106,15 +75,18 @@ While building it, I got hands-on experience with React components, state manage
 
 There are still things I'd like to improve, but this project has been a great learning experience.
 
-## 🔮 Future Improvements
-
-- Add a search feature to find specific news articles.
-- Add a dark mode.
-- Improve article filtering and sorting.
-- Add bookmarks so users can save articles for later.
+✨ Features
+- Two Main News Categories: Switch between Indian news and International news.
+- 7 News Subcategories: Explore news from General, Business, Entertainment, Health, Science, Sports, and Technology.
+- Infinite Scrolling: Automatically loads more articles as you scroll down.
+- Featured News Carousel: Highlights selected news articles in a carousel.
+- Dynamic News Fetching: Fetches news articles from NewsAPI based on the selected category and region.
+- Responsive Design: Provides a smooth browsing experience on desktops, tablets, and mobile devices.
+- Article Details: Displays the news title, description, image, source, and publishing date.
+- Read Full Articles: Click the Read More link to visit the original news source.
 
 ## 👨‍💻 Author
 
 **Aditya**
 
-Built with ❤️ using React.
+Built using React.
