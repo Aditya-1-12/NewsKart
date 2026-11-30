@@ -32,7 +32,7 @@ Want to run NewsKart on your computer? Follow these steps.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Aditya-1-12/NewsKart.git
 ```
 
 ### 2. Open the project folder
