@@ -75,15 +75,6 @@ While building it, I got hands-on experience with React components, state manage
 
 There are still things I'd like to improve, but this project has been a great learning experience.
 
-✨ Features
-- Two Main News Categories: Switch between Indian news and International news.
-- 7 News Subcategories: Explore news from General, Business, Entertainment, Health, Science, Sports, and Technology.
-- Infinite Scrolling: Automatically loads more articles as you scroll down.
-- Featured News Carousel: Highlights selected news articles in a carousel.
-- Dynamic News Fetching: Fetches news articles from NewsAPI based on the selected category and region.
-- Responsive Design: Provides a smooth browsing experience on desktops, tablets, and mobile devices.
-- Article Details: Displays the news title, description, image, source, and publishing date.
-- Read Full Articles: Click the Read More link to visit the original news source.
 
 ## 👨‍💻 Author
 
