@@ -1,0 +1,268 @@
+:root {
+  --brown-950: #1a0f0a;
+  --brown-900: #2b1810;
+  --brown-800: #3e2417;
+  --brown-700: #5a3622;
+  --brown-500: #8b5a3c;
+  --brown-300: #c19a6b;
+  --cream: #f3e5d0;
+  --accent: #e0a96d;
+}
+
+/* ---------- Base ---------- */
+body {
+  background: linear-gradient(160deg, var(--brown-950), var(--brown-900) 50%, #120a06);
+  background-attachment: fixed;
+  color: var(--cream);
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ---------- Navbar ---------- */
+.news-navbar {
+  background: linear-gradient(90deg, var(--brown-950), var(--brown-800), var(--brown-950));
+  background-size: 200% 100%;
+  animation: navShift 12s ease infinite;
+  border-bottom: 1px solid rgba(224, 169, 109, 0.25);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+.brand-text {
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, var(--accent), #fff1d6, var(--accent));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 4s linear infinite;
+}
+
+.brand-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+  animation: pulse 2s infinite;
+}
+
+.cat-btn {
+  color: var(--cream);
+  border: 1px solid rgba(193, 154, 107, 0.4);
+  border-radius: 50rem;
+  padding: 0.3rem 0.9rem;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.cat-btn:hover {
+  background: rgba(193, 154, 107, 0.2);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(224, 169, 109, 0.25);
+}
+
+.cat-btn.active {
+  background: linear-gradient(135deg, var(--accent), var(--brown-500));
+  color: var(--brown-950);
+  font-weight: 600;
+  border-color: transparent;
+  box-shadow: 0 4px 15px rgba(224, 169, 109, 0.4);
+}
+
+/* ---------- Headings ---------- */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  animation: fadeDown 0.7s ease both;
+}
+
+.text-gradient {
+  text-transform: capitalize;
+  background: linear-gradient(90deg, var(--accent), #fff1d6, var(--brown-300));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 5s linear infinite;
+}
+
+/* ---------- Carousel ---------- */
+.featured-carousel {
+  border-radius: 1.2rem;
+  overflow: hidden;
+  border: 1px solid rgba(224, 169, 109, 0.3);
+  animation: fadeDown 0.8s ease both;
+}
+
+.featured-carousel img {
+  height: 420px;
+  object-fit: cover;
+  transition: transform 6s ease;
+}
+
+.featured-carousel .carousel-item.active img {
+  transform: scale(1.08);
+}
+
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26, 15, 10, 0.95), rgba(26, 15, 10, 0.2) 60%, transparent);
+}
+
+.carousel-caption {
+  bottom: 2rem;
+  left: 5%;
+  right: 5%;
+  z-index: 2;
+  animation: fadeUp 0.9s ease both;
+}
+
+.featured-badge {
+  background: linear-gradient(135deg, var(--accent), var(--brown-500));
+  color: var(--brown-950);
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: var(--accent);
+  height: 4px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .featured-carousel img { height: 280px; }
+  .carousel-caption h4 { font-size: 1rem; }
+}
+
+/* ---------- Cards ---------- */
+.news-card {
+  background: linear-gradient(160deg, var(--brown-800), var(--brown-900));
+  border: 1px solid rgba(193, 154, 107, 0.2);
+  border-radius: 1rem;
+  overflow: hidden;
+  color: var(--cream);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(224, 169, 109, 0.15);
+}
+
+.news-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.news-img-wrap img {
+  transition: transform 0.6s ease;
+}
+
+.news-card:hover .news-img-wrap img {
+  transform: scale(1.1);
+}
+
+.news-img-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(43, 24, 16, 0.8), transparent 50%);
+  pointer-events: none;
+}
+
+.source-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  background: rgba(26, 15, 10, 0.85);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  backdrop-filter: blur(4px);
+}
+
+.news-title { color: #fff1d6; font-weight: 600; line-height: 1.4; }
+.news-desc { color: var(--brown-300); }
+.news-date { color: var(--brown-500); }
+
+/* ---------- Buttons ---------- */
+.btn-brown {
+  background: linear-gradient(135deg, var(--brown-500), var(--brown-700));
+  color: var(--cream);
+  border: none;
+  border-radius: 50rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-brown:hover {
+  background: linear-gradient(135deg, var(--accent), var(--brown-500));
+  color: var(--brown-950);
+  transform: scale(1.04);
+  box-shadow: 0 6px 18px rgba(224, 169, 109, 0.4);
+}
+
+/* ---------- Loader / error ---------- */
+.brown-spinner {
+  width: 3rem;
+  height: 3rem;
+  color: var(--accent);
+}
+
+.loader-wrap { color: var(--brown-300); animation: pulseText 1.5s infinite; }
+
+.error-box {
+  background: rgba(120, 30, 20, 0.35);
+  border: 1px solid #a8442f;
+  color: #ffd6cc;
+}
+
+/* ---------- Footer ---------- */
+.news-footer {
+  margin-top: 3rem;
+  color: var(--brown-300);
+  border-top: 1px solid rgba(193, 154, 107, 0.2);
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--brown-950); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--brown-500), var(--brown-700));
+  border-radius: 10px;
+}
+
+/* ---------- Animations ---------- */
+.fade-up { opacity: 0; animation: fadeUp 0.7s ease forwards; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shine {
+  to { background-position: 200% center; }
+}
+@keyframes navShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.5; }
+}
+@keyframes pulseText {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
